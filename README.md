@@ -10,8 +10,8 @@ A Supply Chain Management group project on the distribution of vaccines, injecta
 
 | Phase | Focus | Deliverables |
 | --- | --- | --- |
-| 1 — Network design | Demand setup, Greenfield Analysis, road-distance coverage, and regional-to-local flows | [English phase guide](phase-1/README.md) · [Persian report](phase-1/reports/SCM_Phase1_5.pdf) |
-| 2 — Network optimization | Facility opening, production and distribution flows, cost and revenue, and a no-van scenario | [English phase guide](phase-2/README.md) · [Persian report](phase-2/reports/SCM_Phase2.pdf) |
+| 1 — Network design | Demand setup, Greenfield Analysis, road-distance coverage, and regional-to-local flows | [English report](phase-1/reports/phase-1-network-design-en.md) · [Workbook guide](phase-1/README.md) |
+| 2 — Network optimization | Facility opening, production and distribution flows, cost and revenue, and a no-van scenario | [English report](phase-2/reports/phase-2-network-optimization-en.md) · [Workbook guide](phase-2/README.md) |
 | 3 | Awaiting the course submission | [Phase folder](phase-3/) |
 
 ## Selected results
@@ -23,4 +23,4 @@ A Supply Chain Management group project on the distribution of vaccines, injecta
 
 Use the phase guides to distinguish importable AnyLogistix scenario files from Excel result exports and question-specific workbooks. Open the saved workbooks directly to inspect results. To rerun an experiment, use **Import Scenario** in a compatible AnyLogistix installation and follow the settings in the corresponding report.
 
-The English guides summarize the submitted analysis. The Persian PDFs and Excel workbooks preserve the source material. The figures quoted here are reported classroom model outputs.
+The English reports document the submitted analysis. The Excel workbooks preserve the original scenario inputs and result exports. The figures quoted here are reported classroom model outputs.

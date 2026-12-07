@@ -1,6 +1,6 @@
 # Phase 1 — Facility Location and Coverage
 
-[Original Persian report](reports/SCM_Phase1_5.pdf) · [Excel workbooks](workbooks/)
+[English report](reports/phase-1-network-design-en.md) · [Excel workbooks](workbooks/)
 
 The Phase 1 case models 30 Iranian demand cities over 45 days, from October 1 through November 14, 2026. Demand inputs vary by product and city and include periodic and historical demand. The analysis uses kilograms for flows and kilometers for distances.
 
@@ -25,5 +25,5 @@ The road-based scenario selected Bam, Mashhad, Tehran, Tabriz, Hamadan, Shiraz, 
 | Questions | AnyLogistix scenario inputs | Results and supporting analysis |
 | --- | --- | --- |
 | Q1–Q2, Q4–Q5 | [Master GFA scenario](workbooks/Q1_Q2_Q4_Q5_Master_GFA.xlsx) | [Coverage comparison](workbooks/Q2_Demand_Coverage.xlsx), [250 km flows](workbooks/Product%20Flows_250KM.xlsx), [seven-center flows](workbooks/Product%20Flows_7Centers.xlsx), [site coordinates](workbooks/Q4_Locations_7Centers.xlsx), [flow summary](workbooks/Q5_ProductFlows_7Centers.xlsx) |
-| Q3 | [Radial GFA](workbooks/Q3_GFA_Radial.xlsx), [final Network Optimization scenario](workbooks/Q3_NO_Final.xlsx) | Feasibility checks and selected sites are described in the [report](reports/SCM_Phase1_5.pdf). |
+| Q3 | [Radial GFA](workbooks/Q3_GFA_Radial.xlsx), [final Network Optimization scenario](workbooks/Q3_NO_Final.xlsx) | Feasibility checks and selected sites are described in the [report](reports/phase-1-network-design-en.md). |
 | Q6–Q7 | [Regional model](workbooks/Q6_Q7_Regional_Model.xlsx) | [Regional locations](workbooks/Q6_Regional_Locations.xlsx), [regional flow export](workbooks/Q6_Q7_Regional_Flows.xlsx) |

@@ -1,6 +1,6 @@
 # Phase 2 — Network Optimization and Transport Scenarios
 
-[Original Persian report](reports/SCM_Phase2.pdf) · [Excel workbooks](workbooks/)
+[English report](reports/phase-2-network-optimization-en.md) · [Excel workbooks](workbooks/)
 
 Phase 2 extends the 45-day cold-chain case to Iran and Türkiye. The AnyLogistix Network Optimization model connects factories, regional warehouses, local warehouses, and customers. The model includes production and transport costs, warehouse opening and handling costs, tariffs, inventory rules, and penalties. Factories and the three regional warehouses were included in the baseline, and local warehouses were candidates for opening.
 
